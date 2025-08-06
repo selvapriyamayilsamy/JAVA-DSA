@@ -1,0 +1,49 @@
+class Node{
+    int data;
+    Node next;
+    Node(){
+        this.data=data;
+        this.next=null;
+    }
+}
+class ll{
+    static Node,head,tail;
+    static void create (int data){
+        Node newnode=new node(data);
+        if(head==null){
+            head = newnode;
+            tail= newnode;
+        }
+        else{
+            tail.next=newnode;
+            tail=newnode;
+        }
+    }
+    void display(){
+        Node temp=head;
+        while(!temp=null){
+System.out.print(temp.data);
+System.out.print(temp.neaxt);
+temp=temp.next;
+        }
+    }
+}
+static void minmax(){
+    int max=0;
+    int min=99999999;
+    Node temp=head;
+    while(temp!=null){
+        if(temp.data>max)
+        max=temp.data;
+        if(temp.data<min)
+        min=temp.data;
+    }
+}
+public static void main(String[]args){
+    Scanner s = new Scanner(System.in);
+    ll l= new ll();
+    l.create(12);
+    l.create(909);
+    display();
+    minmax();
+}
